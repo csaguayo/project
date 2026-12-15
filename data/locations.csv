@@ -1,0 +1,62 @@
+
+location_id,country,country_code,continent,agricultural_region,location,latitude,longitude,timezone
+PR01,Puerto Rico,PRI,North America,Southern Agricultural Region,Santa Isabel,17.9661,-66.4049,America/Puerto_Rico
+PR02,Puerto Rico,PRI,North America,Southern Coastal Plain,Salinas,17.9775,-66.2979,America/Puerto_Rico
+PR03,Puerto Rico,PRI,North America,Central Highlands,Adjuntas,18.1627,-66.7221,America/Puerto_Rico
+US01,United States,USA,North America,Central Valley,Fresno,36.7378,-119.7871,America/Los_Angeles
+US02,United States,USA,North America,Sonoran Desert,Yuma,32.6927,-114.6277,America/Phoenix
+US03,United States,USA,North America,South Florida,Homestead,25.4687,-80.4776,America/New_York
+MX01,Mexico,MEX,North America,Sinaloa,Culiacan,24.8091,-107.3940,America/Mazatlan
+MX02,Mexico,MEX,North America,Baja California,Mexicali,32.6245,-115.4523,America/Tijuana
+MX03,Mexico,MEX,North America,Sonora,Hermosillo,29.0729,-110.9559,America/Hermosillo
+CR01,Costa Rica,CRI,North America,Northern Plains,San Carlos,10.3238,-84.4271,America/Costa_Rica
+CR02,Costa Rica,CRI,North America,Guanacaste,Liberia,10.6346,-85.4407,America/Costa_Rica
+CR03,Costa Rica,CRI,North America,Central Highlands,Cartago,9.8644,-83.9194,America/Costa_Rica
+CO01,Colombia,COL,South America,Coffee Region,Pereira,4.8143,-75.6946,America/Bogota
+CO02,Colombia,COL,South America,Cauca Valley,Palmira,3.5394,-76.3036,America/Bogota
+CO03,Colombia,COL,South America,Magdalena,Fundacion,10.5200,-74.1867,America/Bogota
+PE01,Peru,PER,South America,Ica Valley,Ica,-14.0678,-75.7286,America/Lima
+PE02,Peru,PER,South America,Northern Coastal Region,Piura,-5.1945,-80.6328,America/Lima
+PE03,Peru,PER,South America,La Libertad,Trujillo,-8.1116,-79.0288,America/Lima
+CL01,Chile,CHL,South America,Central Valley,Rancagua,-34.1708,-70.7444,America/Santiago
+CL02,Chile,CHL,South America,Maule Valley,Curico,-34.9828,-71.2394,America/Santiago
+CL03,Chile,CHL,South America,Elqui Valley,Vicuna,-30.0319,-70.7081,America/Santiago
+BR01,Brazil,BRA,South America,Sao Francisco Valley,Petrolina,-9.3891,-40.5031,America/Recife
+BR02,Brazil,BRA,South America,Sao Paulo Agricultural Region,Ribeirao Preto,-21.1775,-47.8103,America/Sao_Paulo
+BR03,Brazil,BRA,South America,Amazon Region,Castanhal,-1.2939,-47.9264,America/Belem
+AR01,Argentina,ARG,South America,Mendoza,Mendoza,-32.8895,-68.8458,America/Argentina/Mendoza
+AR02,Argentina,ARG,South America,Upper Rio Negro Valley,General Roca,-39.0333,-67.5833,America/Argentina/Salta
+AR03,Argentina,ARG,South America,Tucuman,San Miguel de Tucuman,-26.8083,-65.2176,America/Argentina/Tucuman
+ES01,Spain,ESP,Europe,Almeria,Almeria,36.8340,-2.4637,Europe/Madrid
+ES02,Spain,ESP,Europe,Murcia,Murcia,37.9922,-1.1307,Europe/Madrid
+ES03,Spain,ESP,Europe,Valencia,Valencia,39.4699,-0.3763,Europe/Madrid
+IT01,Italy,ITA,Europe,Apulia,Foggia,41.4622,15.5446,Europe/Rome
+IT02,Italy,ITA,Europe,Sicily,Ragusa,36.9269,14.7255,Europe/Rome
+IT03,Italy,ITA,Europe,Emilia Romagna,Parma,44.8015,10.3279,Europe/Rome
+GR01,Greece,GRC,Europe,Thessaly,Larissa,39.6390,22.4191,Europe/Athens
+GR02,Greece,GRC,Europe,Crete,Ierapetra,35.0119,25.7423,Europe/Athens
+GR03,Greece,GRC,Europe,Peloponnese,Kalamata,37.0389,22.1142,Europe/Athens
+MA01,Morocco,MAR,Africa,Souss Massa,Agadir,30.4278,-9.5981,Africa/Casablanca
+MA02,Morocco,MAR,Africa,Haouz Plain,Marrakesh,31.6295,-7.9811,Africa/Casablanca
+MA03,Morocco,MAR,Africa,Gharb Plain,Kenitra,34.2610,-6.5802,Africa/Casablanca
+EG01,Egypt,EGY,Africa,Nile Delta,Damanhur,31.0341,30.4682,Africa/Cairo
+EG02,Egypt,EGY,Africa,Upper Egypt,Luxor,25.6872,32.6396,Africa/Cairo
+EG03,Egypt,EGY,Africa,Fayoum Oasis,Fayoum,29.3084,30.8428,Africa/Cairo
+ZA01,South Africa,ZAF,Africa,Western Cape,Worcester,-33.6465,19.4485,Africa/Johannesburg
+ZA02,South Africa,ZAF,Africa,Orange River Valley,Upington,-28.4478,21.2561,Africa/Johannesburg
+ZA03,South Africa,ZAF,Africa,Limpopo,Tzaneen,-23.8332,30.1635,Africa/Johannesburg
+KE01,Kenya,KEN,Africa,Rift Valley,Nakuru,-0.3031,36.0800,Africa/Nairobi
+KE02,Kenya,KEN,Africa,Central Highlands,Nyeri,-0.4167,36.9500,Africa/Nairobi
+KE03,Kenya,KEN,Africa,Coastal Region,Malindi,-3.2192,40.1169,Africa/Nairobi
+IN01,India,IND,Asia,Maharashtra,Nashik,19.9975,73.7898,Asia/Kolkata
+IN02,India,IND,Asia,Gujarat,Junagadh,21.5222,70.4579,Asia/Kolkata
+IN03,India,IND,Asia,Punjab,Ludhiana,30.9010,75.8573,Asia/Kolkata
+TH01,Thailand,THA,Asia,Northeastern Agricultural Region,Nakhon Ratchasima,14.9799,102.0978,Asia/Bangkok
+TH02,Thailand,THA,Asia,Northern Agricultural Region,Chiang Mai,18.7883,98.9853,Asia/Bangkok
+TH03,Thailand,THA,Asia,Eastern Fruit Region,Chanthaburi,12.6113,102.1038,Asia/Bangkok
+VN01,Vietnam,VNM,Asia,Mekong Delta,Can Tho,10.0452,105.7469,Asia/Ho_Chi_Minh
+VN02,Vietnam,VNM,Asia,Central Highlands,Da Lat,11.9404,108.4583,Asia/Ho_Chi_Minh
+VN03,Vietnam,VNM,Asia,Southeastern Agricultural Region,Long Khanh,10.9400,107.2420,Asia/Ho_Chi_Minh
+AU01,Australia,AUS,Oceania,Sunraysia,Mildura,-34.1855,142.1625,Australia/Melbourne
+AU02,Australia,AUS,Oceania,Riverina,Griffith,-34.2885,146.0509,Australia/Sydney
+AU03,Australia,AUS,Oceania,Burdekin Region,Ayr,-19.5764,147.4067,Australia/Brisbane
