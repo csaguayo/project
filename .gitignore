@@ -162,3 +162,7 @@ cython_debug/
 #.idea/
 
 
+
+# Generated weather datasets
+/cache/*.csv
+/cache/weather/
